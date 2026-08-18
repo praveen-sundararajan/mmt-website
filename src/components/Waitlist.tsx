@@ -31,13 +31,14 @@ export default function Waitlist() {
         {status === 'success' ? (
           <div
             role="status"
-            className="mx-auto mt-8 flex max-w-md items-center justify-center gap-3 rounded-2xl border border-emerald-400/30 bg-emerald-400/10 px-5 py-4 text-emerald-200"
+            className="mx-auto mt-8 flex max-w-md items-start gap-3 rounded-2xl border border-emerald-400/30 bg-emerald-400/10 px-5 py-4 text-left text-emerald-200"
           >
-            <svg viewBox="0 0 24 24" className="h-6 w-6 shrink-0" fill="currentColor">
+            <svg viewBox="0 0 24 24" className="mt-0.5 h-6 w-6 shrink-0" fill="currentColor">
               <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.2-4-4L8.2 10.8l2.6 2.6 5-5L17.2 9l-6.4 7.2Z" />
             </svg>
-            <span className="font-medium">
-              You&apos;re on the list! Check {email} for a confirmation.
+            <span className="min-w-0 font-medium">
+              You&apos;re on the list! Check{' '}
+              <span className="break-all">{email}</span> for a confirmation.
             </span>
           </div>
         ) : (
